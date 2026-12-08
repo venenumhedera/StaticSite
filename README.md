@@ -1,0 +1,2 @@
+# StaticSite
+Static Site Generator
